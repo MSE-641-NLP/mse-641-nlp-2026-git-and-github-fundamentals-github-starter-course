@@ -1,4 +1,4 @@
-# Assignment 0 Submission - PR + What was learning/still confused about
+# Assignment 0 Submission - What was learning/still confused about
 
 ## What I Learned
 
